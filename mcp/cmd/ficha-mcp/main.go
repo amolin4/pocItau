@@ -17,7 +17,9 @@ import (
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
 	"github.com/alemolin4/pocitau/mcp/internal/config"
+	"github.com/alemolin4/pocitau/mcp/internal/consulta"
 	"github.com/alemolin4/pocitau/mcp/internal/mcpserver"
+	"github.com/alemolin4/pocitau/mcp/internal/memoria"
 )
 
 // versao é sobrescrita no build: go build -ldflags "-X main.versao=1.2.3".
@@ -46,11 +48,21 @@ func run(ctx context.Context, getenv func(string) string, stderr io.Writer) erro
 	// as mensagens. Por isso o logger escreve no stderr.
 	logger := slog.New(slog.NewJSONHandler(stderr, &slog.HandlerOptions{Level: cfg.NivelLog}))
 
-	srv := mcpserver.New(mcpserver.Opcoes{
+	// Montagem de baixo para cima: dados → casos de uso → transporte.
+	// Para usar um banco, só a linha do repositório muda.
+	repo, err := memoria.NewPadrao()
+	if err != nil {
+		return fmt.Errorf("carregando clientes: %w", err)
+	}
+	srv, err := mcpserver.New(mcpserver.Opcoes{
+		Consultas:       consulta.New(repo),
 		Versao:          versao,
 		TimeoutConsulta: cfg.TimeoutConsulta,
 		Logger:          logger,
 	})
+	if err != nil {
+		return fmt.Errorf("montando servidor: %w", err)
+	}
 
 	logger.Info("servidor iniciado", "versao", versao, "timeout_consulta", cfg.TimeoutConsulta.String())
 	err = srv.Run(ctx, &mcp.StdioTransport{})

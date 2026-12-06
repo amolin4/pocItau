@@ -1,0 +1,78 @@
+[
+  {
+    "id": "3f2b8c1e-7a4d-4e5f-9b6a-1c2d3e4f5a61",
+    "razao_social": "Padaria Pão Quente Ltda",
+    "cnpj": "12.345.678/0001-95",
+    "segmento": "Alimentação",
+    "porte": "EPP",
+    "cliente_desde": "2019-03-12",
+    "score_interno": {
+      "valor": 820,
+      "faixa": "A",
+      "fatores": [
+        { "nome": "pontualidade", "impacto": "positivo", "detalhe": "Nenhum pagamento em atraso nos últimos 24 meses" },
+        { "nome": "tempo_de_relacionamento", "impacto": "positivo", "detalhe": "Relacionamento longo e estável com o banco" },
+        { "nome": "uso_de_limite", "impacto": "neutro", "detalhe": "Uso moderado do limite de crédito" }
+      ]
+    },
+    "produtos": ["conta_pj", "pix_cobranca", "boleto", "capital_de_giro"],
+    "limite_credito": { "contratado_centavos": 5000000, "utilizado_centavos": 1200000 },
+    "cobrancas_vencidas": { "quantidade": 0, "valor_centavos": 0 },
+    "movimentacao_3m": [
+      { "mes": "2026-09", "entradas_centavos": 4120000 },
+      { "mes": "2026-10", "entradas_centavos": 4380000 },
+      { "mes": "2026-11", "entradas_centavos": 4250000 }
+    ]
+  },
+  {
+    "id": "8d1e4a7c-2b3f-4c6d-a5e9-0f7b1d2c3e84",
+    "razao_social": "Tech Soluções Digitais Ltda",
+    "cnpj": "23.456.789/0001-95",
+    "segmento": "Tecnologia",
+    "porte": "ME",
+    "cliente_desde": "2025-04-10",
+    "score_interno": {
+      "valor": 640,
+      "faixa": "B",
+      "fatores": [
+        { "nome": "historico_curto", "impacto": "negativo", "detalhe": "Pouco histórico de relacionamento com o banco" },
+        { "nome": "crescimento_de_faturamento", "impacto": "positivo", "detalhe": "Entradas em crescimento consistente" },
+        { "nome": "uso_de_limite", "impacto": "negativo", "detalhe": "Uso elevado do limite de crédito" }
+      ]
+    },
+    "produtos": ["conta_pj", "pix_cobranca"],
+    "limite_credito": { "contratado_centavos": 2000000, "utilizado_centavos": 1500000 },
+    "cobrancas_vencidas": { "quantidade": 0, "valor_centavos": 0 },
+    "movimentacao_3m": [
+      { "mes": "2026-09", "entradas_centavos": 1800000 },
+      { "mes": "2026-10", "entradas_centavos": 2450000 },
+      { "mes": "2026-11", "entradas_centavos": 3100000 }
+    ]
+  },
+  {
+    "id": "c5a9e2d0-6f18-4b73-8e4a-9d0c1b2a3f57",
+    "razao_social": "Mercadinho Bom Preço Ltda",
+    "cnpj": "34.567.890/0001-30",
+    "segmento": "Varejo",
+    "porte": "EPP",
+    "cliente_desde": "2016-01-05",
+    "score_interno": {
+      "valor": 480,
+      "faixa": "D",
+      "fatores": [
+        { "nome": "atrasos", "impacto": "negativo", "detalhe": "Cobranças vencidas em aberto" },
+        { "nome": "uso_de_limite", "impacto": "negativo", "detalhe": "Limite de crédito praticamente esgotado" },
+        { "nome": "queda_de_faturamento", "impacto": "negativo", "detalhe": "Entradas em queda nos últimos meses" },
+        { "nome": "tempo_de_relacionamento", "impacto": "positivo", "detalhe": "Cliente antigo do banco" }
+      ]
+    },
+    "produtos": ["conta_pj", "boleto", "capital_de_giro"],
+    "limite_credito": { "contratado_centavos": 3000000, "utilizado_centavos": 2920000 },
+    "cobrancas_vencidas": { "quantidade": 3, "valor_centavos": 485000 },
+    "movimentacao_3m": [
+      { "mes": "2026-09", "entradas_centavos": 3800000 },
+      { "mes": "2026-10", "entradas_centavos": 3050000 },
+      { "mes": "2026-11", "entradas_centavos": 2470000 }
+    ]
+  }
+]

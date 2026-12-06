@@ -5,10 +5,13 @@
 package mcpserver
 
 import (
+	"errors"
 	"log/slog"
 	"time"
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
+
+	"github.com/alemolin4/pocitau/mcp/internal/consulta"
 )
 
 // nome identifica o servidor no handshake MCP.
@@ -24,7 +27,9 @@ variação de movimentação, alertas) são responsabilidade do agente; o score 
 
 // Opcoes reúne o que o servidor precisa para ser montado.
 type Opcoes struct {
-	Versao string
+	// Consultas executa os casos de uso chamados pelas tools.
+	Consultas *consulta.Servico
+	Versao    string
 	// TimeoutConsulta limita o tempo de cada chamada de tool.
 	TimeoutConsulta time.Duration
 	Logger          *slog.Logger
@@ -32,10 +37,22 @@ type Opcoes struct {
 
 // New monta o servidor MCP com todas as tools registradas.
 // Devolve o tipo concreto do SDK: quem chama decide o transporte (stdio, memória nos testes).
-func New(op Opcoes) *mcp.Server {
+// Opções inválidas falham aqui, na montagem, e não na primeira chamada do agente.
+func New(op Opcoes) (*mcp.Server, error) {
+	if op.Consultas == nil {
+		return nil, errors.New("mcpserver: Consultas é obrigatório")
+	}
+	if op.TimeoutConsulta <= 0 {
+		return nil, errors.New("mcpserver: TimeoutConsulta deve ser positivo")
+	}
+	if op.Logger == nil {
+		return nil, errors.New("mcpserver: Logger é obrigatório")
+	}
+
 	srv := mcp.NewServer(
 		&mcp.Implementation{Name: nome, Title: "Ficha de Contexto", Version: op.Versao},
 		&mcp.ServerOptions{Instructions: instrucoes, Logger: op.Logger},
 	)
-	return srv
+	registrarFerramentas(srv, op)
+	return srv, nil
 }

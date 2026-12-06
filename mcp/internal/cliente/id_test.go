@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/alemolin4/pocitau/mcp/internal/cliente"
+	"github.com/amolin4/pocitau/mcp/internal/cliente"
 )
 
 func TestParseID(t *testing.T) {

@@ -1,4 +1,4 @@
-module github.com/alemolin4/pocitau/mcp
+module github.com/amolin4/pocitau/mcp
 
 go 1.25.0
 

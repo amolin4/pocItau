@@ -1,7 +1,7 @@
 package mcpserver
 
 import (
-	"github.com/alemolin4/pocitau/mcp/internal/consulta"
+	"github.com/amolin4/pocitau/mcp/internal/consulta"
 )
 
 // DTOs (Data Transfer Objects) de entrada e saída das tools.

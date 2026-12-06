@@ -14,10 +14,10 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/alemolin4/pocitau/mcp/internal/cliente"
-	"github.com/alemolin4/pocitau/mcp/internal/consulta"
-	"github.com/alemolin4/pocitau/mcp/internal/mcpserver"
-	"github.com/alemolin4/pocitau/mcp/internal/memoria"
+	"github.com/amolin4/pocitau/mcp/internal/cliente"
+	"github.com/amolin4/pocitau/mcp/internal/consulta"
+	"github.com/amolin4/pocitau/mcp/internal/mcpserver"
+	"github.com/amolin4/pocitau/mcp/internal/memoria"
 )
 
 const (

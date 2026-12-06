@@ -14,7 +14,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/alemolin4/pocitau/mcp/internal/cliente"
+	"github.com/amolin4/pocitau/mcp/internal/cliente"
 )
 
 // Repositorio é a porta de dados que os casos de uso precisam.

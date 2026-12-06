@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/alemolin4/pocitau/mcp/internal/config"
+	"github.com/amolin4/pocitau/mcp/internal/config"
 )
 
 // ambiente cria um getenv falso a partir de um mapa, sem tocar no ambiente real.

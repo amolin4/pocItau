@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/alemolin4/pocitau/mcp/internal/cliente"
+	"github.com/amolin4/pocitau/mcp/internal/cliente"
 )
 
 // clienteValido monta um cadastro que passa em todas as regras; cada caso de teste

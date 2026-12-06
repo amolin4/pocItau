@@ -13,7 +13,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/alemolin4/pocitau/mcp/internal/cliente"
+	"github.com/amolin4/pocitau/mcp/internal/cliente"
 )
 
 // clientesPadrao são os 3 clientes fictícios. Ficam embutidos no binário

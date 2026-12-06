@@ -8,7 +8,7 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/alemolin4/pocitau/mcp/internal/cliente"
+	"github.com/amolin4/pocitau/mcp/internal/cliente"
 )
 
 // Mensagens de erro devolvidas ao agente. São estáveis e seguras: nunca carregam

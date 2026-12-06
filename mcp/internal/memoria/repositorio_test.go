@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/alemolin4/pocitau/mcp/internal/cliente"
-	"github.com/alemolin4/pocitau/mcp/internal/memoria"
+	"github.com/amolin4/pocitau/mcp/internal/cliente"
+	"github.com/amolin4/pocitau/mcp/internal/memoria"
 )
 
 const (

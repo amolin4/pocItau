@@ -16,10 +16,10 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/alemolin4/pocitau/mcp/internal/config"
-	"github.com/alemolin4/pocitau/mcp/internal/consulta"
-	"github.com/alemolin4/pocitau/mcp/internal/mcpserver"
-	"github.com/alemolin4/pocitau/mcp/internal/memoria"
+	"github.com/amolin4/pocitau/mcp/internal/config"
+	"github.com/amolin4/pocitau/mcp/internal/consulta"
+	"github.com/amolin4/pocitau/mcp/internal/mcpserver"
+	"github.com/amolin4/pocitau/mcp/internal/memoria"
 )
 
 // versao é sobrescrita no build: go build -ldflags "-X main.versao=1.2.3".

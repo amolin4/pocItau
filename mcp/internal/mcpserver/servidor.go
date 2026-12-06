@@ -11,7 +11,7 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"github.com/alemolin4/pocitau/mcp/internal/consulta"
+	"github.com/amolin4/pocitau/mcp/internal/consulta"
 )
 
 // nome identifica o servidor no handshake MCP.

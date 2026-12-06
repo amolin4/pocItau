@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/alemolin4/pocitau/mcp/internal/cliente"
-	"github.com/alemolin4/pocitau/mcp/internal/consulta"
+	"github.com/amolin4/pocitau/mcp/internal/cliente"
+	"github.com/amolin4/pocitau/mcp/internal/consulta"
 )
 
 const idTeste = "3f2b8c1e-7a4d-4e5f-9b6a-1c2d3e4f5a61"

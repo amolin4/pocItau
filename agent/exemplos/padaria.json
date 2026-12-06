@@ -1,0 +1,11 @@
+{
+  "client_id": "3f2b8c1e-7a4d-4e5f-9b6a-1c2d3e4f5a61",
+  "horario_transferencia": "2026-12-06T09:18:00-03:00",
+  "mensagens": [
+    {"autor": "cliente", "texto": "Bom dia! Queria saber sobre capital de giro, vou trocar o forno da padaria antes do Natal.", "horario": "2026-12-06T09:12:00-03:00"},
+    {"autor": "assistente", "texto": "Bom dia! Posso te passar as condições gerais de capital de giro. Você já tem uma linha contratada conosco.", "horario": "2026-12-06T09:12:20-03:00"},
+    {"autor": "cliente", "texto": "Isso, mas preciso de um valor maior e queria ver se dá pra parcelar em 12 vezes.", "horario": "2026-12-06T09:14:00-03:00"},
+    {"autor": "assistente", "texto": "Para valores e prazos personalizados, vou te transferir para o seu gerente.", "horario": "2026-12-06T09:14:30-03:00"},
+    {"autor": "cliente", "texto": "Ótimo, obrigado!", "horario": "2026-12-06T09:15:00-03:00"}
+  ]
+}

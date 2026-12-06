@@ -23,8 +23,3 @@ def bloquear_api_real(monkeypatch):
         monkeypatch.delenv(nome, raising=False)
     monkeypatch.setattr(anthropic.AsyncAnthropic, "__init__", _proibido)
     monkeypatch.setattr(anthropic.Anthropic, "__init__", _proibido)
-
-
-def test_bloqueio_funciona():
-    with pytest.raises(ChamadaRealProibidaError):
-        anthropic.AsyncAnthropic(api_key="sk-ant-qualquer")

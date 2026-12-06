@@ -17,18 +17,13 @@ from pydantic import ValidationError
 from rich.console import Console
 
 from ficha.apresentacao import ROTULOS_NOS, renderizar
-from ficha.config import Config, ConfigInvalidaError, carregar
+from ficha.config import ConfigInvalidaError, carregar
 from ficha.grafo import Dependencias, Estado, construir_grafo
-from ficha.llm import LLM
+from ficha.llm import criar_llm
 from ficha.mcp_cliente import ClienteMCP
 from ficha.modelos import EventoTransferencia
 
 SAIDA_OK, SAIDA_ERRO_DADOS, SAIDA_ENTRADA_INVALIDA = 0, 1, 2
-
-
-def criar_llm(cfg: Config) -> LLM | None:
-    """Sem chave de API não há LLM: o grafo segue pelo caminho determinístico."""
-    return None
 
 
 async def _executar(evento: EventoTransferencia, deps: Dependencias, progresso: Console) -> Estado:

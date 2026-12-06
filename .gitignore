@@ -1,6 +1,7 @@
 # Segredos: nunca versionar
 .env
 .env.*
+!.env.example
 
 # Go
 mcp/bin/
@@ -13,6 +14,9 @@ go.work.sum
 __pycache__/
 *.pyc
 .venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
 
 # Editor / SO
 .idea/

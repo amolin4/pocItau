@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ficha-agente"
+version = "0.1.0"
+description = "Agente que monta a Ficha de Contexto do cliente PJ na transferência para o gerente"
+requires-python = ">=3.12,<3.13"
+# Versões fixadas: a API do LangGraph e dos SDKs muda entre versões, e a POC
+# precisa ser reproduzível na apresentação.
+dependencies = [
+    "langgraph==1.2.25",
+    "pydantic==2.14.4",
+    "anthropic==2.17.0",
+    "python-dotenv==1.2.4",
+    "mcp==2.3.0",
+    "rich==15.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.6",
+]
+
+[project.scripts]
+ficha = "ficha.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "integracao: sobe o servidor MCP em Go de verdade (pulado se o binário não existir)",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+# E/F: erros básicos; I: ordem de imports; UP: sintaxe moderna; B: armadilhas comuns;
+# SIM: simplificações; RUF: regras do próprio ruff.
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]

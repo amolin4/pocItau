@@ -1,0 +1,20 @@
+# Segredos: nunca versionar
+.env
+.env.*
+
+# Go
+mcp/bin/
+*.test
+*.out
+go.work
+go.work.sum
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor / SO
+.idea/
+.vscode/
+.DS_Store

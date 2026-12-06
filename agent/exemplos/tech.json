@@ -1,0 +1,10 @@
+{
+  "client_id": "8d1e4a7c-2b3f-4c6d-a5e9-0f7b1d2c3e84",
+  "horario_transferencia": "2026-12-06T16:05:00-03:00",
+  "mensagens": [
+    {"autor": "cliente", "texto": "Oi, preciso aumentar o limite da empresa com urgência. Fechamos dois contratos novos e o caixa não acompanha.", "horario": "2026-12-06T16:01:00-03:00"},
+    {"autor": "assistente", "texto": "Entendi! O aumento de limite passa por uma análise. Posso abrir a solicitação para você.", "horario": "2026-12-06T16:01:30-03:00"},
+    {"autor": "cliente", "texto": "Preciso disso hoje ainda, a folha dos novos funcionários vence amanhã.", "horario": "2026-12-06T16:03:00-03:00"},
+    {"autor": "assistente", "texto": "Como o prazo é curto, vou te transferir para o gerente avaliar.", "horario": "2026-12-06T16:03:40-03:00"}
+  ]
+}
